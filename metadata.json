@@ -1,0 +1,5 @@
+{
+  "name": "Cattle Disease AI Predictor",
+  "description": "An AI-powered tool to assist farmers and veterinarians in predicting potential diseases in cattle based on observed symptoms and vital signs. This application provides a preliminary analysis and is not a substitute for professional veterinary diagnosis.",
+  "requestFramePermissions": []
+}
